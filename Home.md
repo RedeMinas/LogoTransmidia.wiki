@@ -27,3 +27,5 @@ Referencia nova marca da oi: A empresa investiu na mutabilidade de sua forma com
 1. _http://image.slidesharecdn.com/apresinovadoresespmtransmidia-110628232003-phpapp02-110629111633-phpapp02/95/transmidia-inovadoresespm-13-728.jpg?cb=1311880475_
 1. _http://aierj.org/site/wp-content/uploads/2015/11/images.jpg_
 1. _https://br.pinterest.com/pin/136093219966744544/_
+1. _http://www.downloadswallpapers.com/wallpapers/2012/fevereiro/wallpaper-lampada-de-gel-colorido-937.jpg_
+
