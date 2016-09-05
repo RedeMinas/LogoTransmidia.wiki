@@ -1,7 +1,7 @@
 Identidade Visual Transmídia
 
 
-**Conceito:**
+**Conceito(prévia):**
 
 
 Transmidia é tido como um transito e fluxos de informações disseminadas em diversos formatos, plataformas, formas e meios. Daí em diante, o setor transmidia é um local de experimentações, pesquisas, ideia e muitas conexões para fazer nascer novos pontos de vistas e perspectivas com relação a   Acredita nas diferenças e na liberdade, 
